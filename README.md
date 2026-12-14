@@ -1,5 +1,7 @@
 ## Hi there 👋
 
+[![GitHub Flashback 2026 for @jamesmontemagno: 9,668 contributions so far, at least 4,874 commits, and 1,618 pull requests](./github-flashback-2026-sunset.svg)](https://githubflashback.com/#/u/jamesmontemagno?year=2026)
+
 - 🔭 I’m James Montemagno
 - 🏢 I work at Microsoft where I help support developer communities
 - 🎥 I make fun coding videos & stream at [https://youtube.com/jamesmontemagno](https://www.youtube.com/jamesmontemagno?sub_confirmation=1)
